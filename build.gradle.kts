@@ -24,7 +24,7 @@ dependencies {
     annotationProcessor("org.projectlombok:lombok:1.18.46")
 
     // Gson implementation for plugin update service
-    implementation("com.google.code.gson:gson:2.14.0")
+    // implementation("com.google.code.gson:gson:2.14.0")
 }
 
 tasks.test {
@@ -48,16 +48,8 @@ tasks.shadowJar {
 
     // Relocate libraries
     relocate("org.bstats", "${project.group}.libs.bstats")
-    relocate("com.google.gson", "${project.group}.libs.gson")
+    // relocate("com.google.gson", "${project.group}.libs.gson")
 
     // Minimize to reduce file size except GSON implementation
-    minimize {
-
-        // keep GSON
-        exclude(
-            dependency(
-                "com.google.code.gson:gson:.*"
-            )
-        )
-    }
+    minimize()
 }
