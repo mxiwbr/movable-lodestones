@@ -1,5 +1,6 @@
 package com.github.mxiwbr.movablelodestones;
 
+import com.github.mxiwbr.movablelodestones.listeners.EntityListener;
 import com.github.mxiwbr.movablelodestones.registries.CommandRegistry;
 import com.github.mxiwbr.movablelodestones.services.UpdateService;
 import com.github.mxiwbr.movablelodestones.utils.ConsoleUtils;
@@ -46,6 +47,9 @@ public final class MovableLodestones extends JavaPlugin {
         }
 
         newVersionAvailable = UpdateService.checkForUpdates();
+
+        // Register EntityListener
+        getServer().getPluginManager().registerEvents(new EntityListener(), this);
 
         CommandRegistry.registerCommands();
 
