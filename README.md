@@ -1,88 +1,43 @@
-# TEMPLATE
+# MovableLoadstones
 
-[![Java](https://img.shields.io/badge/Java-21-brightgreen)](https://www.java.com/)
-#### PUT CORRECT MINECRAFT VERSION AND LINK HERE
-[![Minecraft](https://img.shields.io/badge/Minecraft_Java_Edition-1.21.5_to_26.1.x-blue)](https://www.minecraft.net/de-de/article/minecraft-java-edition-26-1-2)
+[![Java](https://img.shields.io/badge/Java-25-brightgreen)](https://www.java.com/)
+[![Minecraft](https://img.shields.io/badge/Minecraft_Java_Edition-26.3-blue)](https://www.minecraft.net/)
 [![API](https://img.shields.io/badge/API-PaperMC-white)](https://papermc.io/)
-#### PUT CORRECT BSTATS LINK HERE
-[![bStats](https://img.shields.io/badge/bStats-Active-blue)](https://bstats.org/plugin/bukkit/Offerly/12345)
+[![bStats](https://img.shields.io/badge/bStats-Active-blue)](https://bstats.org/plugin/bukkit/MovableLodestones/35983)
 [![Plugin](https://img.shields.io/badge/Type-Plugin-yellow)](#)
 [![License](https://img.shields.io/badge/License-GPLv3-lightgrey)](https://www.gnu.org/licenses/gpl-3.0.en.html#license-text)
 [![Open Source](https://img.shields.io/badge/Open%20Source-Yes-brightgreen)](https://opensource.org/)
-#### PUT CORRECT MODRINTH LINK HERE
-[![Modrinth](https://img.shields.io/badge/Available%20on-Modrinth-00AF5C?logo=modrinth)](https://modrinth.com/project/offerly)
+[![Modrinth](https://img.shields.io/badge/Available%20on-Modrinth-00AF5C?logo=modrinth)](https://modrinth.com/project/movablelodestones)
+[![Available on GitHub](https://img.shields.io/badge/Available_on-GitHub-181717?logo=github&logoColor=white)](https://github.com/mxiwbr/movable-lodestones)
 
-SHORT DESCRIPTION
+MovableLodestone is a lightweight PaperMC plugin that lets pistons push and pull lodestones, which are normally immovable in vanilla Minecraft.
 
-## Features
-
-* ...
-* ...
-* ...
-* ...
-
-## Usage
-
-1. ...
-2. ...
-3. ...
+Moving a lodestone still unlinks any compasses pointing to it, but with the lodestone teleport mechanic discovered by DanCraftHero, that can be pretty useful. Therefore with this plugin, you can activate redstone contraptions thousands of blocks away with a simple click of a button.
 
 ## Installation
 
-1. Download the latest .jar from [Modrinth](https://modrinth.com/project/offerly/versions)
-   or [GitHub](https://github.com/mxiwbr/offerly/releases)
+1. Download the latest .jar from [Modrinth](https://modrinth.com/project/movablelodestones/versions)
+   or [GitHub](https://github.com/mxiwbr/movable-lodestones/releases)
 2. Place it in your server's `plugins` folder
-3. (Optional) Configure the plugin via `config.yml` and restart the server or use the plugin's reload command
 
 ## Commands
 
 | Command                  | Description                                                                    | Permission |
 |--------------------------|--------------------------------------------------------------------------------|------------|
-| `/TEMPLATE disable`      | Disables the plugin.                                                           | OP         |
-| `/TEMPLATE enable`       | Enables the plugin.                                                            | OP         |
-| `/TEMPLATE reloadconfig` | Reloads the plugin’s configuration (`config.yml`).                             | OP         |
-| `/TEMPLATE resetconfig`  | Resets the plugin’s configuration (`config.yml`) and automatically reloads it. | OP         |
-| `/TEMPLATE help`         | Shows this command overview in the ingame chat.                                | OP         |
-| `/TEMPLATE version`      | Shows the current plugin version in the ingame chat and checks for updates.    | OP         |
+| `/movablelodestones help`         | Shows a command overview in the ingame chat.                                | OP         |
+| `/movablelodestones version`      | Shows the current plugin version in the ingame chat and checks for updates.    | OP         |
+| `/movablelodestones update`      | Updates the plugin if a new version is available. The optional parameter 'restart' can be used to automatically restart the server afterwards.    | OP         |
 
 ## Supported Versions
 
-- PaperMC on Minecraft Versions xx.xx.xx - xx.xx.xx
-- PurpurMC on Minecraft Versions xx.xx.xx - xx.xx.xx
+- PaperMC on Minecraft Versions 26.3 - 26.4
+- PurpurMC on Minecraft Versions 26.3 - 26.4
 
-## Config
-
-Edit the `config.yml` in the plugin's folder to adapt it to your preferences:
-
-```
-# =========================================
-# TEMPLATE - Configuration
-# =========================================
-
-enabled: true # Enable/disable plugin functionality
-
-# =========================================
-# Advanced Settings – only modify if you know what you're doing!
-# Misconfiguring these could potentially break the plugin or cause unexpected behavior.
-# =========================================
-
-console:
-  enable-logging: true
-  enable-additional-logging: false # Extra debug logs
-
-bstats:
-  enabled: true
-
-```
-
-#### Resetting the config
-
-In order to reset the plugin's config to its default values, either use the `/offerly resetconfig` command or delete the
-`config.yml` file in the plugin's folder and restart the server.
+## Disclaimer
+Since plugins are server-side and vanilla clients don't expect lodestones to move, the animation may look a bit glitchy while one is being pushed. This is purely visual and doesn't affect the functionality.
 
 ## Help
-#### PUT THE CORRECT ISSUES LINK HERE
-If you need any help, please feel free to open an issue: [Open an issue](https://github.com/mxiwbr/offerly/issues)
+If you need any help, please feel free to open an issue: [Open an issue](https://github.com/mxiwbr/movable-lodestones/issues)
 
 ## bStats
 
@@ -105,9 +60,3 @@ This plugin is licensed under the **GNU General Public License v3**.
 ### Author
 
 Developed with ❤ by [**mxiwbr**](https://github.com/mxiwbr)
-
-### Open Source Libraries
-
-A big thanks to the open-source projects that made this plugin possible:
-
-* ... by ... - [description] (licensed under the ...).

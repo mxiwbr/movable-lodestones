@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "com.github.mxiwbr"
-version = "1.0.0-alpha"
+version = "1.0.0-beta.1"
 
 repositories {
     mavenCentral()
@@ -16,15 +16,8 @@ dependencies {
     // bStats
     implementation("org.bstats:bstats-bukkit:3.2.1")
 
-    testImplementation(platform("org.junit:junit-bom:5.12.2"))
-    testImplementation("org.junit.jupiter:junit-jupiter")
-    testRuntimeOnly("org.junit.platform:junit-platform-launcher")
-
-    // compile only if all features are available in 1.21.11 (plugin works 1.21.11 and newer)
-    compileOnly("io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT")
-
-    // string utilities
-    implementation("org.apache.commons:commons-text:1.13.1")
+    // compile only if all features are available in 26.3 (plugin works 26.3 and newer)
+    compileOnly("io.papermc.paper:paper-api:26.3.build.+")
 
     // Lombok
     compileOnly("org.projectlombok:lombok:1.18.46")
@@ -32,9 +25,6 @@ dependencies {
 
     // Gson implementation for plugin update service
     implementation("com.google.code.gson:gson:2.14.0")
-
-    // FI framework for GUIs
-    implementation("com.github.stefvanschie.inventoryframework:IF:0.12.0")
 }
 
 tasks.test {
@@ -46,7 +36,7 @@ tasks.build {
 }
 
 java {
-    toolchain.languageVersion.set(JavaLanguageVersion.of(21))
+    toolchain.languageVersion.set(JavaLanguageVersion.of(25))
 }
 
 tasks.shadowJar {
@@ -59,8 +49,6 @@ tasks.shadowJar {
     // Relocate libraries
     relocate("org.bstats", "${project.group}.libs.bstats")
     relocate("com.google.gson", "${project.group}.libs.gson")
-    relocate("org.apache.commons.text", "${project.group}.libs.commonstext")
-    relocate("com.github.stefvanschie.inventoryframework", "${project.group}.libs.inventoryframework")
 
     // Minimize to reduce file size except GSON implementation
     minimize {
@@ -71,16 +59,5 @@ tasks.shadowJar {
                 "com.google.code.gson:gson:.*"
             )
         )
-
-        // keep IF
-        exclude(
-            dependency(
-                "com.github.stefvanschie.inventoryframework:IF:.*"
-            )
-        )
-    }
-
-    manifest {
-        attributes["paperweight-mappings-namespace"] = "spigot"
     }
 }
