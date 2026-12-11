@@ -1,7 +1,7 @@
 # MovableLoadstones
 
 [![Java](https://img.shields.io/badge/Java-25-brightgreen)](https://www.java.com/)
-[![Minecraft](https://img.shields.io/badge/Minecraft_Java_Edition-26.3-blue)](https://www.minecraft.net/)
+[![Minecraft](https://img.shields.io/badge/Minecraft_Java_Edition-26.3+-blue)](https://www.minecraft.net/)
 [![API](https://img.shields.io/badge/API-PaperMC-white)](https://papermc.io/)
 [![bStats](https://img.shields.io/badge/bStats-Active-blue)](https://bstats.org/plugin/bukkit/MovableLodestones/35983)
 [![Plugin](https://img.shields.io/badge/Type-Plugin-yellow)](#)
