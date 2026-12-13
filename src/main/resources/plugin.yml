@@ -2,7 +2,7 @@ name: MovableLodestones
 description: A PaperMC plugin that makes lodestones movable.
 author: mxiwbr
 website: https://github.com/mxiwbr/movable-lodestones
-version: '1.0.0-beta.1'
+version: '1.0.0'
 main: com.github.mxiwbr.movablelodestones.MovableLodestones
 # Plugin works in 26.3 and newer versions
 api-version: '26.3'
